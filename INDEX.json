@@ -1,0 +1,13 @@
+{
+ "schema": "cain42.record_level_evidence.index.v1",
+ "repo": "cain-42-rsi-filled-memory",
+ "status": "AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL \u00b7 LEVEL E: NOT ESTABLISHED",
+ "bundles": [
+  {
+   "bundle": "rsi-capx1-filled-memory-2026-12-04",
+   "merkle_root": "0a8a5fd6a33c38ce7a32c4815bfb6f4653fd5b6ca9152ece041b5d935dba5454",
+   "files": 10,
+   "verifier": "verify_capx1_offline.py"
+  }
+ ]
+}
